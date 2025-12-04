@@ -11,6 +11,12 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    ActivityFeed: typeof import('./src/components/ActivityFeed.vue')['default']
+    AppHeader: typeof import('./src/components/AppHeader.vue')['default']
     HelloWorld: typeof import('./src/components/HelloWorld.vue')['default']
+    TaskFilters: typeof import('./src/components/TaskFilters.vue')['default']
+    TaskForm: typeof import('./src/components/TaskForm.vue')['default']
+    TaskList: typeof import('./src/components/TaskList.vue')['default']
+    TaskStats: typeof import('./src/components/TaskStats.vue')['default']
   }
 }
